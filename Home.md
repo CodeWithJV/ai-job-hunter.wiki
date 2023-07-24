@@ -1,38 +1,7 @@
-Welcome to the ai-job-hunter wiki!
+# Welcome to the ai-job-hunter wiki!
 
-Typescript as language
+This is an open source project for junior developers to practice their coding skills while looking for work. Our goal is to provide a friendly and supportive coding environment for people to grow their technical skills while they are looking for work.
 
-Just care about learnings, not so much about product
+## Discord
 
-## Possible features
-- integrations
- - linked in app 
- - github app 
-
-- cover letter writer
- - upload your CV to act as base information
-
-- practice interview
- - LLM to act as interviewer
- - text to speech to generate voice prompts
- - speech to text to parse intervewee responses
-
-- suggested jobs
-  - learn about applicants background
-  - hit apis of job sites (if available)
-  - scraping job sites
-  - email notifications
-  - UI for suggested jobs
-
-- job tracker db
- - where have you applied, what stage are you at, what feedback do you get
- - alerts about stuff you need to do
-  - comms templates
-
-- company research
- - recommended companies - suggested fit
-
-- gamification, making it fun, not feel like work
-
-## Initial tasks
-
+To join the discord group go to [CodeWithJV](http://codewithjv.com) and register for the free membership. Ask JV for the ai-job-hunter role if you want to receive discord notifications about the project.
