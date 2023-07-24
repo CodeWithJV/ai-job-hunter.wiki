@@ -5,6 +5,12 @@ This page lists some of the initial agreements and decisions of the folks workin
 - [SvelteKit](https://kit.svelte.dev/) as front end library
 - [Tailwind](https://tailwindcss.com/) for css
 
+## Decision making
+- simple emoji voting in discord for technical / product decisions
+    - mention the @ai-job-hunter role
+    - update this page if folks agree 
+- if you want to add a new library to the code base then get agreement first to avoid wasted work
+
 ## Gitflow
 - main branch is production ready, deployable at any time, new features managed through formal releases
 - dev branch is for code which has passed code review and is intended for next release. Please make PRs to get code into this branch.
