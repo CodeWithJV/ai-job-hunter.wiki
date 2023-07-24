@@ -40,11 +40,11 @@
 - proof of concept - run script, see a bunch of job data in terminal
 - store potential jobs in db
 
-# company research
+### company research
 - run script give company url as arg
 - reads their website, save it locally
 - chunk it up and send pieces to LLM for analysis
 - hit local version of llama use 
 
-## questions
+#### questions
 - user can ask LLM questions about the company
